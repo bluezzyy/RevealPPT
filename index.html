@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Team Share Template</title>
+  </head>
+  <body>
+    <div class="deck-shell">
+      <div class="deck-frame">
+        <aside class="sidebar">
+          <div class="brand">
+            <small id="deckEyebrow"></small>
+            <h1 id="deckTitle"></h1>
+            <p id="deckSubtitle"></p>
+          </div>
+          <nav class="nav-list" id="navList" aria-label="Slides"></nav>
+          <div class="side-footer">
+            <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+            <div class="counter">
+              <span id="currentNo">01</span>
+              <span id="totalNo">00</span>
+            </div>
+            <div class="copyright">
+              <strong id="deckOwner"></strong>
+              <span id="deckDate"></span>
+            </div>
+          </div>
+        </aside>
+
+        <main class="stage">
+          <div class="reveal">
+            <div class="slides" id="slides"></div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

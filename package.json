@@ -1,0 +1,46 @@
+{
+  "name": "reveal-team-share",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "A reveal.js-powered team sharing deck starter with a reusable presentation core and scaffolding CLI.",
+  "license": "MIT",
+  "bin": {
+    "reveal-team-share": "./bin/reveal-team-share.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./defineDeck": "./src/defineDeck.js"
+  },
+  "files": [
+    "bin",
+    "scripts",
+    "src",
+    "template",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "export:pdf": "node scripts/export-pdf.mjs"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "playwright-core": "^1.52.0",
+    "reveal.js": "^5.2.1"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21"
+  },
+  "keywords": [
+    "revealjs",
+    "slides",
+    "presentation",
+    "template",
+    "scaffold"
+  ]
+}
