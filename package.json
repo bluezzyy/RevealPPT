@@ -4,6 +4,15 @@
   "type": "module",
   "description": "A reveal.js-powered team sharing deck starter with a reusable presentation core and scaffolding CLI.",
   "license": "MIT",
+  "author": "bluezzyy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bluezzyy/RevealPPT.git"
+  },
+  "homepage": "https://github.com/bluezzyy/RevealPPT#readme",
+  "bugs": {
+    "url": "https://github.com/bluezzyy/RevealPPT/issues"
+  },
   "bin": {
     "reveal-team-share": "./bin/reveal-team-share.js"
   },
@@ -21,6 +30,9 @@
   ],
   "engines": {
     "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "dev": "vite --host 0.0.0.0",

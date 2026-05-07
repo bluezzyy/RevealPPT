@@ -63,9 +63,22 @@ npm run export:pdf
 
 ## 发布前建议
 
-- 在 `package.json` 里补充真实的 `repository`、`author`、`homepage`
-- 把包发布到 npm：`npm publish --access public`
-- 在 GitHub 打开 Issues / Discussions，方便收集模板需求
+- 先确认 npm 包名 `reveal-team-share` 仍然可用
+- 在 GitHub 仓库开启 Issues / Discussions，方便收集模板需求
+
+## CI 与发版
+
+- `CI` 工作流会在 push 和 pull request 时自动跑 `npm ci`、`npm run build` 和 `npm pack --dry-run`
+- `Publish to npm` 工作流会在 GitHub Release 发布后自动执行 `npm publish --provenance --access public`
+- 工作流文件在 `.github/workflows/ci.yml` 和 `.github/workflows/publish-npm.yml`
+
+## 首次发布 checklist
+
+1. 在 npm 上确认包名可用
+2. 在 npm 包设置里配置 GitHub Trusted Publisher，关联这个仓库
+3. 确认 `package.json` 版本号正确
+4. 在 GitHub 上创建一个对应版本的 Release
+5. 等待 `Publish to npm` 工作流完成
 
 ## 内容编写说明
 
